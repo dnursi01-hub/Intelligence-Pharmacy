@@ -1,0 +1,6 @@
+{
+  "name": "PharmaCore AI",
+  "description": "Clinical Decision Support, Voice Agent Monitoring, Prescription Reviews, and Inventory Command Terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
